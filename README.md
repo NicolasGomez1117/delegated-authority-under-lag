@@ -1,4 +1,3 @@
----
 # Delegated Authority Under Lag
 
 This repository contains a frozen Failure Lab measurement instrument.
